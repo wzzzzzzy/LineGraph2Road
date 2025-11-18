@@ -1,9 +1,8 @@
 
-# LineGraph2Road: Enhancing Road Graph Extraction via Line Graph Reasoning
+# LineGraph2Road: Structural Graph Reasoning on Line Graphs for Road Network Extraction
 
 
-This repository is the official implementation of [LineGraph2Road: Structural Graph Reasoning on Line Graphs for Road
-Network Extraction](). 
+This repository is the official implementation of [LineGraph2Road: Structural Graph Reasoning on Line Graphs for Road Network Extraction](). 
 
 ![Caption or Alt Text](framework.png)
 
