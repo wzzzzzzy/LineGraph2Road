@@ -1,0 +1,13 @@
+pytorch
+torchvision
+torch-geometric
+addict
+torchmetrics
+scipy
+cv2
+tqdm
+yaml
+rtree 
+scikit-learn 
+matplotlib 
+shapely
