@@ -80,22 +80,6 @@ You can download pretrained models here:
 [Global-scale]()
 
 
-## Results
-
-Our model achieves the following performance on :
-
-| Methods                        | Prec.↑ | Rec.↑  | F1↑   | APLS↑ | Prec.↑ | Rec.↑  | F1↑   | APLS↑ |
-|--------------------------------|--------|--------|-------|--------|--------|--------|-------|--------|
-|                                | **City-scale Dataset**             |        |       |        | **SpaceNet Dataset**              |        |       |        |
-|  [RoadTracer]()               | 78.00  | 57.44  | 66.16 | 57.29  | 78.61  | 62.45  | 69.90 | 56.03  |
-|  [Sat2Graph](https://github.com/songtaohe/Sat2Graph)                 | 80.70  | 72.28  | 76.26 | 63.14  | 85.93  | 76.55  | 80.97 | 64.43  |
-|  [TD-Road](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136690553.pdf)                   | 81.94  | 71.63  | 76.43 | 65.74  | 84.81  | **77.80**  | 81.15 | 65.15  |
-|  [RNGDet](https://github.com/TonyXuQAQ/RNGDetPlusPlus)                    | 85.97  | 69.78  | 76.87 | 65.75  | 90.91  | 73.25  | 81.13 | 65.61  |
-|  [RNGDet++](https://github.com/TonyXuQAQ/RNGDetPlusPlus)                  | 85.65  | 72.58  | 78.44 | 67.76  | 91.34  | 75.24  | 82.51 | 67.73  |
-|  [SAM-Road](https://github.com/htcr/sam_road)                  | 90.47  | 67.69  | 77.23 | 68.37  | 93.03  | 70.97  | 80.52 | 71.64  |
-|  [SAM-Road++](https://github.com/earth-insights/samroadplus)                | 88.39  | 73.39  | 80.01 | 68.34  | **93.68**  | 72.23  | 81.57 | 73.44  |
-| **Ours**                      | 91.09  | 75.44  | 82.37 | 68.88  | 92.82  | 77.11  | **84.24** | **73.94** |
-| **Ours** w/ Overpass          | **93.28*  | **75.45**  | **82.37** | **70.85**  | 93.50  | 76.38  | 84.08 | 73.36 |
 
 # NOTICE
 This project is based on [Segment Anything](https://github.com/facebookresearch/segment-anything)
