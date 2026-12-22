@@ -73,11 +73,15 @@ See RNGDet++ Repo for APLS and TOPO evaluation for [SpaceNet](https://github.com
 
 ## Pre-trained Models
 
-You can download pretrained models here:
+Download pretrained models from [Hugging Face](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/tree/main):
 
-[SpaceNet]()
-[City-scale]()
-[Global-scale](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/tree/main)
+| Dataset | Standard | With overpass head |
+| --- | --- | --- |
+| SpaceNet | [Download](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/resolve/main/spacenet_sam_0416_new_edge4_nooffset_newpairs_nei64_model-9.pth?download=true) | [Download](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/resolve/main/spacenet_sam_1106_nei64_overpass_0_model-9.pth?download=true) |
+| City-scale | [Download](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/resolve/main/cityscale_sam_0413_nei64_512_2500_model-9.pth?download=true) | [Download](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/resolve/main/cityscale_sam_0221_nei64_512_overpass_model-9.pth?download=true) |
+| Global-scale | — | [Download](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/resolve/main/globalscale_sam_0923_nei64_512_overpass_model-29.pth?download=true) |
+
+See the [model card](https://huggingface.co/wzzzzzzy-99/LineGraph2Road) for checkpoint details and historical evaluation notes.
 
 
 
