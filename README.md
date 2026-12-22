@@ -77,7 +77,7 @@ You can download pretrained models here:
 
 [SpaceNet]()
 [City-scale]()
-[Global-scale]()
+[Global-scale](https://huggingface.co/wzzzzzzy-99/LineGraph2Road/tree/main)
 
 
 
